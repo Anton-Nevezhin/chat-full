@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Чат на HTML, CSS, JavaScript, PHP, SQL</title>
+  </head>
+  <body>
+    <div class="content">
+      <h1>Учебный чат</h1>
+
+      <div>
+        <p>С применением HTML, CSS, JavaScript, PHP, SQL</p>
+      </div>
+      
+      <!-- Форма входа -->
+      <div id="login-form" class="login-form">
+        <input type="text" id="username" placeholder="Введите ваше имя" class="login-input" />
+        <button id="login-btn" class="btn_middle">Войти в чат</button>
+      </div>
+      
+      <!-- Чат (изначально скрыт) -->
+      <div class='messages' style="display: none;">
+       <ul>
+       </ul>
+      </div>
+      
+      <!-- Поле ввода (изначально скрыто) -->
+      <textarea placeholder='Напишите сообщение' class="textarea" style="display: none;"></textarea>
+      
+      <!-- Имя текущего пользователя и кнопка выхода (изначально скрыто) -->
+      <div id="user-controls" style="display: none;">
+        <div class='user-controls'>
+          <p style="margin: 0;">Отправляете сообщение как: <strong><span id="current-user-name"></span></strong></p>
+          <button id="logout-btn" class="btn_middle">Выйти из чата</button>
+        </div>
+      </div>
+
+      <p>Автор: Антон Невежин</p>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
+
+

@@ -1,0 +1,210 @@
+/*Обнуление*/
+*,
+*:before,
+*:after {
+	padding: 0;
+	margin: 0;
+	border: 0;
+	box-sizing: border-box;
+}
+
+html,
+body {
+	padding: 0 20px;
+	background-color: #333;
+	font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+	color: #fff;
+	font-size: 16px;
+}
+
+.content {
+	margin-left: auto;
+	margin-right: auto;
+	text-align: center;
+}
+
+.wrapper {
+	padding: 30px;
+}
+
+li {
+	list-style: none;
+}
+
+h1 {
+	margin: 20px 0px 0px 0px;
+
+}
+h2 {
+	margin: 20px 0px 0px 0px;
+}
+
+p {
+	margin: 20px 0px 0px 0px;
+}
+
+a:hover {
+	text-decoration: none;
+}
+
+/* Форма входа */
+.login-form {
+	width: 400px;
+	margin: 40px auto;
+	padding: 20px;
+}
+
+.login-input {
+	width: 100%;
+	height: 50px;
+	margin-bottom: 20px;
+	padding: 10px;
+	font-size: 18px;
+	color: #fff;
+	background-color: rgb(44, 43, 43);
+	border: 1px solid #ddd;
+	border-radius: 8px;
+}
+
+.messages {
+	width: 800px;
+	height: 560px;
+	margin-top: 20px;
+	margin-left: auto;
+	margin-right: auto;
+	overflow: auto;
+	padding: 10px;
+	border: 1px solid #ddd;
+	border-radius: 8px;
+}
+
+.message {
+	width: fit-content;
+	margin-top: 10px;
+	padding: 4px 8px;
+	text-align: left;
+	margin-left: auto; /* для выравнивания вправо */
+  	margin-right: 0;
+	color: black;
+	letter-spacing: 0.05em;
+	background-color: rgb(0, 248, 89);
+	border-radius: 4px;
+}
+
+/* Стиль для сообщений других пользователей */
+.outside-message {
+	width: fit-content;
+	margin-top: 10px;
+	padding: 4px 8px;
+	text-align: left;
+	margin-left: 0; /* для выравнивания влево */
+  	margin-right: auto;
+	color: black;
+	letter-spacing: 0.05em;
+	background-color: rgb(231, 231, 0);
+	border-radius: 4px;
+}
+
+.textarea {
+	width: 800px;
+	height: 100px;
+	margin-left: auto;
+	margin-right: auto;
+	margin-top: 20px;
+	padding: 10px;
+	display: block;
+	font-size: 18px;
+	color: #fff;
+	background-color: rgb(44, 43, 43);
+	border: 1px solid #ddd;
+	border-radius: 8px;
+}
+
+.button {
+	padding: 15px;
+	font-size: 16px;
+	font-weight: 700;
+	margin: 0px 0px 20px 0px;
+	cursor: pointer;
+	background-color: rgb(231, 231, 0);
+}
+
+.btn_middle {
+	display: block;
+	margin-left: auto;
+	margin-right: auto;
+	margin-top: 20px;
+	width: 240px;
+	height: 60px;
+	border-radius: 8px;
+	font-size: 18px;
+}
+
+/* Стиль для кнопки выхода в flexbox-контейнере */
+#logout-btn {
+	display: block;
+	margin-left: 0;
+	margin-right: 0;
+	margin-top: 0;
+}
+
+button {
+	height: 40px;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	transition: all 0.3s ease 0s;
+	padding: 0px 16px;
+	background-color: rgb(231, 231, 0);
+	font-weight: 700;
+	font-size: 16px;
+	cursor: pointer;
+}
+
+button:hover {
+	background-color: rgb(0, 248, 89);
+}
+
+.link {
+	font-size: 20px;
+	color: rgb(231, 231, 0);
+}
+
+.user-controls {
+	margin-top: 20px;
+	margin-left: auto;
+	margin-right: auto;
+	width: 800px;
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+
+}
+
+@media (max-width: 767px) {
+    .messages, .textarea {
+        width: 90vw;
+	}
+	body {
+		padding: 0 0px;
+    }
+
+	.user-controls {
+		width: 90vw;
+		display: block;
+	}
+
+	#logout-btn {
+		margin-top: 20px;
+		margin-left: auto;
+		margin-right: auto;
+	}
+
+	.login-form {
+		width: 90vw;
+	}
+
+	.login-input {
+		width: 80vw;
+	}
+}
